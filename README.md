@@ -1,0 +1,1 @@
+This repository contains my MBA dissertation research on the role of employer branding in influencing employee retention within the luxury hospitality industry in Sri Lanka. The study focuses on employees working in five-star hotels in the Colombo District and examines how employer branding factors affect employees’ intention to continue employment.
